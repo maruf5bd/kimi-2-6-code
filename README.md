@@ -230,6 +230,12 @@ For auth behavior, test an invalid key with:
 
 It should fail immediately and should not save the invalid key.
 
+## Credits and Acknowledgements
+
+- **Original Project:** Based on [Doriandarko/kimi-2-6-code](https://github.com/Doriandarko/kimi-2-6-code), which adapted Anthropic's Claude Code for the Moonshot Kimi K2.6 model.
+- **Core Engine:** Built upon the foundational interactive AI engineering workflow developed by **Anthropic**.
+- **Windows Support:** This fork (maruf5bd/kimi-2-6-code) adds a dedicated Windows installation script (`install.ps1`) and patches for building the CLI on Windows using Bun.
+
 ## License
 
 Private internal repository. All rights reserved.
