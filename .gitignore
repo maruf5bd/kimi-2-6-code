@@ -3,3 +3,7 @@ dist/
 cli
 cli-dev
 openclaw/
+
+# Windows binaries
+cli.exe
+kimi.exe

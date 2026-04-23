@@ -159,7 +159,7 @@ const defines = {
 } as const
 
 const cmd = [
-  'bun',
+  process.execPath,
   'build',
   './src/entrypoints/cli.tsx',
   '--compile',

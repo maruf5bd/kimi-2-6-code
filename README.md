@@ -18,7 +18,7 @@ Kimi 2.6 Code brings an interactive AI engineering workflow into your shell: cha
 ## Requirements
 
 - Bun 1.3.11 or newer
-- macOS or Linux
+- macOS, Linux, or Windows (via Bun)
 - A Moonshot API key from the Kimi Open Platform
 
 Create an API key in the Moonshot console:
@@ -28,6 +28,24 @@ https://platform.kimi.ai/console/api-keys
 ```
 
 ## Install
+
+### Windows
+
+Run the provided PowerShell installation script:
+
+```powershell
+.\install.ps1
+```
+
+To enable global access from any directory, run this command in an **Elevated PowerShell** (Administrator):
+
+```powershell
+[Environment]::SetEnvironmentVariable("PATH", $env:PATH + ";$PWD", "User")
+```
+
+Restart your terminal and use the `kimi` command.
+
+### macOS & Linux
 
 ```bash
 bun install
